@@ -1,0 +1,36 @@
+.color-grid {
+    display: grid;
+    gap: 8px;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.color-item {
+    align-items: center;
+    background: var(--bg);
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px;
+    transition: all 0.2s ease;
+}
+
+.color-item:hover {
+    background: var(--border);
+    transform: scaleY(1.05);
+}
+
+.color-swatch {
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    height: 40px;
+    width: 40px;
+}
+
+.color-value {
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 9px;
+    text-transform: uppercase;
+}

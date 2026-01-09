@@ -1,0 +1,33 @@
+.font-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.font-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px;
+    background: var(--bg);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.font-item:hover {
+    background: var(--border);
+}
+
+.font-preview {
+    font-size: 15px;
+}
+
+.font-name {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--muted);
+    max-width: 150px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
